@@ -1,4 +1,4 @@
-# Projet 5 — Mini-SPN : cryptanalyse différentielle
+# Mini-SPN : cryptanalyse différentielle
 
 **Objectif.** Retrouver la clé du dernier tour (K5, 16 bits) d'un SPN de 16 bits à 4 tours avec des S-box de 4 bits, par cryptanalyse différentielle à textes clairs choisis (Biham & Shamir, 1991 ; Heys, 2002).
 
