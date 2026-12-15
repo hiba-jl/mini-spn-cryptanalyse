@@ -1,0 +1,108 @@
+<svg aria-label="Taux de réussite pour la clé complète K5 de 16 bits, un panneau par S-box" viewBox="0 0 1120 630" width="1120" height="630" xmlns="http://www.w3.org/2000/svg" font-family="Lato, Carlito, Arial, sans-serif">
+<rect width="1120" height="630" fill="#FFFFFF"/>
+<text x="66" y="542.0" font-size="22" fill="#6B7280" text-anchor="end">0 %</text>
+<text x="66" y="321.0" font-size="22" fill="#6B7280" text-anchor="end">50 %</text>
+<text x="66" y="100.0" font-size="22" fill="#6B7280" text-anchor="end">100 %</text>
+<text x="66" y="144.2" font-size="22" font-weight="700" fill="#2F7D27" text-anchor="end">90 %</text>
+<rect x="78.0" y="92" width="321.3" height="442" fill="#FFFFFF" stroke="#E3E8EE" stroke-width="1.5"/>
+<line x1="78.0" x2="399.3" y1="313.0" y2="313.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="78.0" x2="399.3" y1="92.0" y2="92.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="78.0" x2="399.3" y1="136.2" y2="136.2" stroke="#3E9B35" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="78.0" y="46" font-size="26" font-weight="900" fill="#8A94A3">S-box faible</text>
+<text x="78.0" y="76" font-size="22" fill="#6B7280">δ = 12 · chemin : 1 sur 7</text>
+<polygon points="90.6,534.0 90.6,517.2 104.5,507.5 120.8,473.0 136.7,404.1 151.1,313.9 166.0,230.8 181.4,166.3 196.7,122.9 211.6,105.3 226.8,100.0 241.9,92.0 257.0,92.0 272.2,92.0 272.2,534.0" fill="#E7EAEE" opacity="0.85"/>
+<polyline points="90.6,517.2 104.5,507.5 120.8,473.0 136.7,404.1 151.1,313.9 166.0,230.8 181.4,166.3 196.7,122.9 211.6,105.3 226.8,100.0 241.9,92.0 257.0,92.0 272.2,92.0" fill="none" stroke="#8A94A3" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="90.6" cy="517.2" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="104.5" cy="507.5" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="120.8" cy="473.0" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="136.7" cy="404.1" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="151.1" cy="313.9" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="166.0" cy="230.8" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="181.4" cy="166.3" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="196.7" cy="122.9" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="211.6" cy="105.3" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="226.8" cy="100.0" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="241.9" cy="92.0" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="257.0" cy="92.0" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="272.2" cy="92.0" r="4.5" fill="#8A94A3" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="192.0" x2="192.0" y1="136.2" y2="534.0" stroke="#8A94A3" stroke-width="2"/>
+<circle cx="192.0" cy="136.2" r="8" fill="#FFFFFF" stroke="#8A94A3" stroke-width="3.5"/>
+<text x="204.0" y="348.4" font-size="24" font-weight="900" fill="#8A94A3">82 paires</text>
+<text x="204.0" y="374.4" font-size="20" fill="#6B7280">pour 90 %</text>
+<text x="90.6" y="564" font-size="21" fill="#6B7280" text-anchor="middle">8</text>
+<text x="181.4" y="564" font-size="21" fill="#6B7280" text-anchor="middle">64</text>
+<text x="272.2" y="564" font-size="21" fill="#6B7280" text-anchor="middle">512</text>
+<text x="363.0" y="564" font-size="21" fill="#6B7280" text-anchor="middle">4 096</text>
+<rect x="433.3" y="92" width="321.3" height="442" fill="#FFFFFF" stroke="#E3E8EE" stroke-width="1.5"/>
+<line x1="433.3" x2="754.7" y1="313.0" y2="313.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="433.3" x2="754.7" y1="92.0" y2="92.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="433.3" x2="754.7" y1="136.2" y2="136.2" stroke="#3E9B35" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="433.3" y="46" font-size="26" font-weight="900" fill="#1E4E8C">S-box de Heys</text>
+<text x="433.3" y="76" font-size="22" fill="#6B7280">δ = 8 · chemin : 1 sur 28</text>
+<polygon points="445.9,534.0 445.9,534.0 459.8,534.0 476.2,532.2 492.0,533.1 506.4,531.3 521.3,523.4 536.7,503.9 552.1,483.6 567.0,422.6 582.1,322.7 597.2,230.8 612.4,169.8 627.5,126.5 642.6,97.3 657.8,93.8 672.9,92.0 688.0,92.0 688.0,534.0" fill="#DCE6F3" opacity="0.85"/>
+<polyline points="445.9,534.0 459.8,534.0 476.2,532.2 492.0,533.1 506.4,531.3 521.3,523.4 536.7,503.9 552.1,483.6 567.0,422.6 582.1,322.7 597.2,230.8 612.4,169.8 627.5,126.5 642.6,97.3 657.8,93.8 672.9,92.0 688.0,92.0" fill="none" stroke="#1E4E8C" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="445.9" cy="534.0" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="459.8" cy="534.0" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="476.2" cy="532.2" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="492.0" cy="533.1" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="506.4" cy="531.3" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="521.3" cy="523.4" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="536.7" cy="503.9" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="552.1" cy="483.6" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="567.0" cy="422.6" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="582.1" cy="322.7" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="597.2" cy="230.8" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="612.4" cy="169.8" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="627.5" cy="126.5" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="642.6" cy="97.3" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="657.8" cy="93.8" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="672.9" cy="92.0" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="688.0" cy="92.0" r="4.5" fill="#1E4E8C" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="624.1" x2="624.1" y1="136.2" y2="534.0" stroke="#1E4E8C" stroke-width="2"/>
+<circle cx="624.1" cy="136.2" r="8" fill="#FFFFFF" stroke="#1E4E8C" stroke-width="3.5"/>
+<text x="636.1" y="348.4" font-size="24" font-weight="900" fill="#1E4E8C">474 paires</text>
+<text x="636.1" y="374.4" font-size="20" fill="#6B7280">pour 90 %</text>
+<text x="445.9" y="564" font-size="21" fill="#6B7280" text-anchor="middle">8</text>
+<text x="536.7" y="564" font-size="21" fill="#6B7280" text-anchor="middle">64</text>
+<text x="627.5" y="564" font-size="21" fill="#6B7280" text-anchor="middle">512</text>
+<text x="718.3" y="564" font-size="21" fill="#6B7280" text-anchor="middle">4 096</text>
+<rect x="788.7" y="92" width="321.3" height="442" fill="#FFFFFF" stroke="#E3E8EE" stroke-width="1.5"/>
+<line x1="788.7" x2="1110.0" y1="313.0" y2="313.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="788.7" x2="1110.0" y1="92.0" y2="92.0" stroke="#EEF1F4" stroke-width="1.5"/>
+<line x1="788.7" x2="1110.0" y1="136.2" y2="136.2" stroke="#3E9B35" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="788.7" y="46" font-size="26" font-weight="900" fill="#2F7D27">S-box PRESENT</text>
+<text x="788.7" y="76" font-size="22" fill="#6B7280">δ = 4 · chemin : 1 sur 150</text>
+<polygon points="801.2,534.0 801.2,534.0 815.1,534.0 831.5,534.0 847.3,534.0 861.8,533.1 876.6,534.0 892.0,534.0 907.4,530.5 922.3,531.3 937.4,520.7 952.6,497.8 967.7,472.1 982.8,385.5 998.0,286.5 1013.1,204.3 1028.2,126.5 1043.4,101.7 1058.5,93.8 1073.6,92.0 1088.8,92.0 1088.8,534.0" fill="#DDEEDA" opacity="0.85"/>
+<polyline points="801.2,534.0 815.1,534.0 831.5,534.0 847.3,534.0 861.8,533.1 876.6,534.0 892.0,534.0 907.4,530.5 922.3,531.3 937.4,520.7 952.6,497.8 967.7,472.1 982.8,385.5 998.0,286.5 1013.1,204.3 1028.2,126.5 1043.4,101.7 1058.5,93.8 1073.6,92.0 1088.8,92.0" fill="none" stroke="#2F7D27" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="801.2" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="815.1" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="831.5" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="847.3" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="861.8" cy="533.1" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="876.6" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="892.0" cy="534.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="907.4" cy="530.5" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="922.3" cy="531.3" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="937.4" cy="520.7" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="952.6" cy="497.8" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="967.7" cy="472.1" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="982.8" cy="385.5" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="998.0" cy="286.5" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1013.1" cy="204.3" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1028.2" cy="126.5" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1043.4" cy="101.7" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1058.5" cy="93.8" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1073.6" cy="92.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1088.8" cy="92.0" r="4.5" fill="#2F7D27" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="1026.3" x2="1026.3" y1="136.2" y2="534.0" stroke="#2F7D27" stroke-width="2"/>
+<circle cx="1026.3" cy="136.2" r="8" fill="#FFFFFF" stroke="#2F7D27" stroke-width="3.5"/>
+<text x="802.7" y="206.9" font-size="24" font-weight="900" fill="#2F7D27">1387 paires</text>
+<text x="802.7" y="232.9" font-size="20" fill="#6B7280">pour 90 %</text>
+<text x="801.2" y="564" font-size="21" fill="#6B7280" text-anchor="middle">8</text>
+<text x="892.0" y="564" font-size="21" fill="#6B7280" text-anchor="middle">64</text>
+<text x="982.8" y="564" font-size="21" fill="#6B7280" text-anchor="middle">512</text>
+<text x="1073.6" y="564" font-size="21" fill="#6B7280" text-anchor="middle">4 096</text>
+<text x="78" y="612" font-size="21" fill="#4A5260">Nombre de paires N (échelle ×2)</text>
+<line x1="790" x2="826" y1="605" y2="605" stroke="#4A5260" stroke-width="4"/>
+<text x="836" y="612" font-size="21" fill="#4A5260">mesure (500 clés par point)</text>
+</svg>

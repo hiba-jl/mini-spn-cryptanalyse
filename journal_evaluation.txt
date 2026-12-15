@@ -1,0 +1,103 @@
+
+=== Faible (δ=12) — S = 7E085CA23FB61D94 — spectre DDT {0: 158, 2: 48, 4: 33, 12: 1}
+ΔP = 0400  ->  ΔU4 = 2002   p = 0.140625 ≈ 2^-2.83
+  tour 1: S12: 4→2 (12/16)
+  tour 2: S23: 4→2 (12/16)
+  tour 3: S33: 2→9 (4/16)
+  S-box actives au dernier tour : ['S41', 'S44']
+ΔP = 0400  ->  ΔU4 = 0220   p = 0.070312 ≈ 2^-3.83
+  tour 1: S12: 4→2 (12/16)
+  tour 2: S23: 4→2 (12/16)
+  tour 3: S33: 2→6 (2/16)
+  S-box actives au dernier tour : ['S42', 'S43']
+Caractéristique principale : p_trail = 2^-2.83, p_différentielle mesurée = 2^-2.81
+  N=     8  partiel 15.6%  complet  3.8%  modèle 11.3%  rang moyen   44.2
+  N=    11  partiel 24.2%  complet  6.0%  modèle 20.5%  rang moyen   26.3
+  N=    16  partiel 40.4%  complet 13.8%  modèle 37.2%  rang moyen   17.3
+  N=    23  partiel 61.4%  complet 29.4%  modèle 56.4%  rang moyen    8.0
+  N=    32  partiel 74.6%  complet 49.8%  modèle 75.4%  rang moyen    2.8
+  N=    45  partiel 89.0%  complet 68.6%  modèle 90.6%  rang moyen    1.2
+  N=    64  partiel 97.2%  complet 83.2%  modèle 97.8%  rang moyen    1.0
+  N=    91  partiel 99.6%  complet 93.0%  modèle 99.8%  rang moyen    1.0
+  N=   128  partiel 99.8%  complet 97.0%  modèle 100.0%  rang moyen    1.0
+  N=   181  partiel 100.0%  complet 98.2%  modèle 100.0%  rang moyen    1.0
+  N=   256  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+  N=   362  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+  N=   512  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+
+=== Heys (δ=8) — S = E4D12FB83A6C5907 — spectre DDT {0: 153, 2: 62, 4: 18, 6: 6, 8: 1}
+ΔP = B0B0  ->  ΔU4 = 0808   p = 0.035156 ≈ 2^-4.83
+  tour 1: S11: B→2 (8/16), S13: B→2 (8/16)
+  tour 2: S23: A→8 (6/16)
+  tour 3: S31: 2→5 (6/16)
+  S-box actives au dernier tour : ['S42', 'S44']
+ΔP = 0F00  ->  ΔU4 = 0660   p = 0.019775 ≈ 2^-5.66
+  tour 1: S12: F→4 (6/16)
+  tour 2: S22: 4→6 (6/16)
+  tour 3: S32: 4→6 (6/16), S33: 4→6 (6/16)
+  S-box actives au dernier tour : ['S42', 'S43']
+ΔP = B0B0  ->  ΔU4 = 8008   p = 0.011719 ≈ 2^-6.42
+  tour 1: S11: B→2 (8/16), S13: B→2 (8/16)
+  tour 2: S23: A→8 (6/16)
+  tour 3: S31: 2→9 (2/16)
+  S-box actives au dernier tour : ['S41', 'S44']
+Caractéristique principale : p_trail = 2^-4.83, p_différentielle mesurée = 2^-4.81
+  N=     8  partiel  1.6%  complet  0.0%  modèle  0.4%  rang moyen   95.3
+  N=    11  partiel  1.8%  complet  0.0%  modèle  1.2%  rang moyen   86.3
+  N=    16  partiel  3.4%  complet  0.4%  modèle  2.1%  rang moyen   72.4
+  N=    23  partiel  8.0%  complet  0.2%  modèle  5.0%  rang moyen   56.2
+  N=    32  partiel 12.6%  complet  0.6%  modèle  9.7%  rang moyen   42.3
+  N=    45  partiel 21.4%  complet  2.4%  modèle 18.0%  rang moyen   29.5
+  N=    64  partiel 35.0%  complet  6.8%  modèle 31.5%  rang moyen   17.7
+  N=    91  partiel 59.2%  complet 11.4%  modèle 51.4%  rang moyen    5.3
+  N=   128  partiel 74.6%  complet 25.2%  modèle 71.0%  rang moyen    1.8
+  N=   181  partiel 89.0%  complet 47.8%  modèle 87.5%  rang moyen    1.6
+  N=   256  partiel 95.8%  complet 68.6%  modèle 97.0%  rang moyen    1.0
+  N=   362  partiel 99.4%  complet 82.4%  modèle 99.6%  rang moyen    1.0
+  N=   512  partiel 100.0%  complet 92.2%  modèle 100.0%  rang moyen    1.0
+  N=   724  partiel 100.0%  complet 98.8%  modèle 100.0%  rang moyen    1.0
+  N=  1024  partiel 100.0%  complet 99.6%  modèle 100.0%  rang moyen    1.0
+  N=  1448  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+  N=  2048  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+
+=== PRESENT (δ=4) — S = C56B90AD3EF84712 — spectre DDT {0: 144, 2: 72, 4: 24}
+ΔP = 0009  ->  ΔU4 = 0909   p = 0.003906 ≈ 2^-8.00
+  tour 1: S14: 9→4 (4/16)
+  tour 2: S22: 1→9 (4/16)
+  tour 3: S31: 4→5 (4/16), S34: 4→5 (4/16)
+  S-box actives au dernier tour : ['S42', 'S44']
+ΔP = 0007  ->  ΔU4 = 9009   p = 0.003906 ≈ 2^-8.00
+  tour 1: S14: 7→1 (4/16)
+  tour 2: S24: 1→9 (4/16)
+  tour 3: S31: 1→9 (4/16), S34: 1→9 (4/16)
+  S-box actives au dernier tour : ['S41', 'S44']
+ΔP = 0007  ->  ΔU4 = 0099   p = 0.003906 ≈ 2^-8.00
+  tour 1: S14: 7→1 (4/16)
+  tour 2: S24: 1→9 (4/16)
+  tour 3: S31: 1→3 (4/16), S34: 1→3 (4/16)
+  S-box actives au dernier tour : ['S43', 'S44']
+Caractéristique principale : p_trail = 2^-8.00, p_différentielle mesurée = 2^-7.23
+  N=     8  partiel  0.0%  complet  0.0%  modèle  0.0%  rang moyen  125.1
+  N=    11  partiel  0.2%  complet  0.0%  modèle  0.1%  rang moyen  122.8
+  N=    16  partiel  0.2%  complet  0.0%  modèle  0.1%  rang moyen  115.3
+  N=    23  partiel  0.8%  complet  0.0%  modèle  0.2%  rang moyen  112.7
+  N=    32  partiel  1.4%  complet  0.2%  modèle  0.4%  rang moyen  101.0
+  N=    45  partiel  1.0%  complet  0.0%  modèle  0.8%  rang moyen   92.2
+  N=    64  partiel  3.4%  complet  0.0%  modèle  2.3%  rang moyen   87.5
+  N=    91  partiel  6.2%  complet  0.8%  modèle  3.7%  rang moyen   76.2
+  N=   128  partiel 13.6%  complet  0.6%  modèle  6.9%  rang moyen   53.6
+  N=   181  partiel 20.6%  complet  3.0%  modèle 13.4%  rang moyen   42.7
+  N=   256  partiel 29.6%  complet  8.2%  modèle 23.1%  rang moyen   30.3
+  N=   362  partiel 42.8%  complet 14.0%  modèle 38.8%  rang moyen   15.1
+  N=   512  partiel 58.4%  complet 33.6%  modèle 58.3%  rang moyen    7.7
+  N=   724  partiel 75.8%  complet 56.0%  modèle 76.6%  rang moyen    3.0
+  N=  1024  partiel 91.6%  complet 74.6%  modèle 91.8%  rang moyen    1.6
+  N=  1448  partiel 98.2%  complet 92.2%  modèle 97.6%  rang moyen    1.1
+  N=  2048  partiel 99.6%  complet 97.8%  modèle 99.7%  rang moyen    1.0
+  N=  2896  partiel 100.0%  complet 99.6%  modèle 100.0%  rang moyen    1.0
+  N=  4096  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+  N=  5793  partiel 100.0%  complet 100.0%  modèle 100.0%  rang moyen    1.0
+
+Référence Heys 0B00→0606 (p=27/1024=2^-5.25, mesurée 2^-5.24) : N=64: 30%, N=128: 69%, N=256: 93%, N=512: 100%
+
+Durée : 35 s, 500 essais (clés aléatoires) par point.
